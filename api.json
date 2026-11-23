@@ -1,8 +1,8 @@
 {
-  "sha": "de605cdb1f41e306bde16bf43f735b0ec277aa5f",
-  "runNumber": 70,
-  "commitMessage": "docs: auto-regenerate code-derived docs [skip ci]",
-  "size": 11654363,
-  "sha256": "cb57d0375183edaf48b5fc8585802bcef99e25419af4024f324daea9f15aeaf3",
-  "downloadUrl": "https://raw.githubusercontent.com/Bobjack18/zemer-android7/apk/cb57d0375183edaf48b5fc8585802bcef99e25419af4024f324daea9f15aeaf3.apk"
+  "sha": "bbbb015763cfd7b79baa3ff04a9590dbb7202592",
+  "runNumber": 75,
+  "commitMessage": "fix(density): reapply the display scale after a WebView load resets it (#655)",
+  "size": 11654369,
+  "sha256": "86f24ead70fda39312a0f31ac80e8127d20c68efd6300b49871ada549bcac4bc",
+  "downloadUrl": "https://raw.githubusercontent.com/Bobjack18/zemer-android7/apk/86f24ead70fda39312a0f31ac80e8127d20c68efd6300b49871ada549bcac4bc.apk"
 }

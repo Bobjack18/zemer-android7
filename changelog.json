@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "sha": "bbbb015763cfd7b79baa3ff04a9590dbb7202592",
+      "runNumber": 75,
+      "commitMessage": "fix(density): reapply the display scale after a WebView load resets it (#655)"
+    },
+    {
       "sha": "de605cdb1f41e306bde16bf43f735b0ec277aa5f",
       "runNumber": 70,
       "commitMessage": "docs: auto-regenerate code-derived docs [skip ci]"
