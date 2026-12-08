@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "sha": "0f78b5daf5ef130284db54bdf82bfb2a1f829d3e",
+      "runNumber": 101,
+      "commitMessage": "fix(library): open My Top when the stored length is not a number (#666)"
+    },
+    {
       "sha": "bbbb015763cfd7b79baa3ff04a9590dbb7202592",
       "runNumber": 75,
       "commitMessage": "fix(density): reapply the display scale after a WebView load resets it (#655)"
